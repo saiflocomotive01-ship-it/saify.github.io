@@ -1,0 +1,28 @@
+# OS Files
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build Files
+dist/
+build/
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Backup Files
+*.bak
+*.backup
+*~
+
+# Cache
+.cache/
+.parcel-cache/
